@@ -11,7 +11,10 @@ import { DiskoNeraka, DISKO_FRAMES } from "./DiskoNeraka";
 import { Rockstar, ROCKSTAR_FRAMES } from "./Rockstar";
 import { Makan, MAKAN_FRAMES } from "./Makan";
 import { ThreePoint, THREEPOINT_FRAMES } from "./ThreePoint";
+import { Enak, ENAK_FRAMES } from "./Enak";
 import { Muria, MURIA_FRAMES } from "./Muria";
+import { Sleting, SLETING_FRAMES } from "./Sleting";
+import { Checklist, CHECKLIST_FRAMES } from "./Checklist";
 import { Pfp } from "./Pfp";
 import { ClayPortrait, PORTRAIT_H, PORTRAIT_W } from "./ClayPortrait";
 import { StickerCard, STICKER_SIZE } from "./Stickers";
@@ -190,6 +193,9 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="Makan" component={Makan} durationInFrames={MAKAN_FRAMES} fps={FPS} width={1080} height={1920} />
       <Composition id="ThreePoint" component={ThreePoint} durationInFrames={THREEPOINT_FRAMES} fps={FPS} width={1080} height={1920} />
       <Composition id="Muria" component={Muria} durationInFrames={MURIA_FRAMES} fps={FPS} width={1080} height={1920} />
+      <Composition id="Enak" component={Enak} durationInFrames={ENAK_FRAMES} fps={FPS} width={1080} height={1920} />
+      <Composition id="Sleting" component={Sleting} durationInFrames={SLETING_FRAMES} fps={FPS} width={1080} height={1920} />
+      <Composition id="Checklist" component={Checklist} durationInFrames={CHECKLIST_FRAMES} fps={FPS} width={1080} height={1920} />
       <Composition id="Pfp" component={Pfp} durationInFrames={60} fps={FPS} width={1080} height={1920} />
       <Composition
         id="Avatar3D"

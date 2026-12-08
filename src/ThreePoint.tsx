@@ -15,7 +15,7 @@ export type V3 = [number, number, number];
 type SceneProps = { f: number; d: number; t: number };
 export type Cam = { position: V3; fov: number; target: V3 };
 
-const KEN: Outfit = { hair: "fringe", glasses: "none", shaved: true, baggy: true, skin: "#e8c4a0", top: "#141416", topTex: "noise", pants: "#151517", pantsTex: "noise", shoe: "#0e0e10", sole: "#2a2a2c" };
+export const KEN: Outfit = { hair: "fringe", glasses: "none", shaved: true, baggy: true, skin: "#e8c4a0", top: "#141416", topTex: "noise", pants: "#151517", pantsTex: "noise", shoe: "#0e0e10", sole: "#2a2a2c" };
 const STONE: Outfit = { ...KEN, skin: "#9a968e" };
 const ASTRO: Outfit = { ...KEN, top: "#eceae4", pants: "#eceae4", shoe: "#f2f2ee", sole: "#b9b6ae" };
 const OPP: Outfit = { hair: "slick", glasses: "none", shaved: true, skin: "#a3a099", top: "#8e8b84", topTex: "noise", pants: "#77746e", pantsTex: "noise", shoe: "#6a6862", sole: "#55534e" };
